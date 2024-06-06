@@ -1,1 +1,1 @@
-* integracao sqlserver entityframeworkcore
+# integracao sqlserver entityframeworkcore
