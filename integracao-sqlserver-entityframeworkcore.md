@@ -59,6 +59,23 @@
 ![image](https://github.com/GustavoArielRos/integracao-sqlserver-entityframeworkcore/assets/101509337/29d99535-370a-4771-b9fb-be13ff98afde)
 
 
+## Resumo
+
+* eu criei duas bibliotecas de classe 
+
+![image](https://github.com/GustavoArielRos/integracao-sqlserver-entityframeworkcore/assets/101509337/ca56dcdd-bf7e-4847-be1a-22f0f7ba6d55)
+
+* a biblioteca de classe Infraestrutura é onde vai ter o DbContext(pega os dados do banco através da conectionstring)
+* a biblioteca de classe User vai ter uma pASTA enTIDADES ONDE TEM A CLASSE "User" que é tabela do sql em formato de classe
+
+
+* Na API eu tenho a pasta Controller que é basicamente onde tem os métodos HTTP(get,post, delete etc...)
+* para cada entidade(tabela) eu tenho que ter uma controler(métodos http)
+
+![image](https://github.com/GustavoArielRos/integracao-sqlserver-entityframeworkcore/assets/101509337/53b121d0-5963-426d-b972-cfb76034783a)
+
+* Na API também é onde tem o appsettings que de fato faz a conexão com o banco de dados
+
 
 
 
